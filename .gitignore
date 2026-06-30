@@ -33,6 +33,12 @@ out/
 build
 dist
 
+# Compiled TypeScript output (declaration + source maps)
+*.d.ts
+*.d.ts.map
+*.js
+!*.config.js
+
 # IDEs and editors
 /.idea
 .project
@@ -49,6 +55,10 @@ dist
 !.vscode/launch.json
 !.vscode/extensions.json
 
+# SQLite
+*.db
+*.db-journal
+
 # Debug
 logs
 *.log
@@ -60,3 +70,5 @@ pnpm-debug.log*
 # Misc
 .DS_Store
 *.pem
+private_key.pem
+public_key.pem
